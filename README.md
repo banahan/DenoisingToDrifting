@@ -1,5 +1,7 @@
 # Denoising to Drifting
 
+Denoising to Drifting: A Feasibility Study of CT-to-MRI Translation in Emergency Spine Imaging using Generative Drifting Models
+
 Training and inference for NCCT-to-T2 translation with a shared UNet. 
 Four trainers:
 - `train_diffusion.py` — DDIM diffusion
