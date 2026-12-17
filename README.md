@@ -1,13 +1,14 @@
 # Denoising to Drifting
 
-Training and inference for NCCT-to-T2 translation with a shared UNet. Four trainers:
-
+Training and inference for NCCT-to-T2 translation with a shared UNet. 
+Four trainers:
 - `train_diffusion.py` — DDIM diffusion
 - `train_cfm.py` — conditional flow matching
 - `train_drift.py` — generative drifting with pixel features
 - `train_drift_features.py` — generative drifting with a ResNet18 or DenseNet121 feature encoder
 
-`extract_metrics.py` scores saved test images. `model_metrics_comparisons.py` averages those CSVs and writes a LaTeX table.
+`extract_metrics.py` scores saved test images. 
+`model_metrics_comparisons.py` averages those CSVs and writes a LaTeX table.
 
 ## Data
 
